@@ -7,6 +7,7 @@ This repository provides **organization-wide** GitHub community health defaults 
 - Replace Experimental warning with Unaudited/as-is public status (badge, disclaimer, CONTRIBUTING/SECURITY wording).
 - Add the canonical DuraShare definition, key-feature list, People block, License, and Disclaimer to the org defaults README.
 - Point the organization profile README note at the `grifortis` profile path instead of a local `profile/README.md`.
+- Add Serecolipringo to the org defaults README: a short description, a link to the `serecolipringo` repository, and the People entry.
 
 ## 2026-08
 
